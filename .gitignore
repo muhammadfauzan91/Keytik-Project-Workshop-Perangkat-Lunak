@@ -1,0 +1,18 @@
+# Dependencies & Build Web/Backend
+node_modules/
+dist/
+
+# Environment & Rahasia Lokal
+.env
+backend/.env
+web-admin/.env
+
+# Flutter / Mobile Build & Cache
+**/build/
+**/.dart_tool/
+*.apk
+
+# Logs & OS/Editor
+*.log
+.DS_Store
+Thumbs.db
